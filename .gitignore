@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Raw and processed datasets
+data/
+
+# Trained machine learning models
+models/
+
+# Generated reports containing dataset-derived information
+reports/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Sensitive configuration files
+.env
+.streamlit/secrets.toml
+
+# Editor configuration
+.vscode/
